@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_global_schema_tech_insights",
+  "info": {
+    "displayName": "TechInsights"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "action_grid": {
+      "type": "component",
+      "component": "home-schema.home-action-grid",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

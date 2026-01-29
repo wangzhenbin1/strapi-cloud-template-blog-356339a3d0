@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_home_schema_home_components",
+  "info": {
+    "displayName": "Home-component"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

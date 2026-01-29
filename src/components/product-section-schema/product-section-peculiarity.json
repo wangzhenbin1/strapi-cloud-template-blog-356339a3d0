@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_section_schema_product_section_peculiarities",
+  "info": {
+    "displayName": "ProductSection-peculiarity"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_global_schema_menu_sub_items",
+  "info": {
+    "displayName": "Secondary-menu"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

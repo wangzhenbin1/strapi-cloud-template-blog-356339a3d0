@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_home_schema_home_oem_orm_info_cards",
+  "info": {
+    "displayName": "Home-OemOrmInfoCard"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "picture_set": {
+      "type": "component",
+      "component": "global-schema.picture-set",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

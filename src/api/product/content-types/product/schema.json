@@ -1,0 +1,82 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "slug": {
+      "type": "uid"
+    },
+    "short_description": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "pageSections": {
+      "type": "dynamiczone",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "components": [
+        "product-section-schema.product-section-video",
+        "product-section-schema.product-section-specs",
+        "product-section-schema.product-section-size",
+        "product-section-schema.product-section-hero",
+        "product-section-schema.product-section-gallery",
+        "product-section-schema.product-section-features",
+        "product-section-schema.product-section-documents",
+        "product-section-schema.product-section-description",
+        "product-section-schema.product-section-related",
+        "product-section-schema.product-section-structure",
+        "product-section-schema.product-section-gplot",
+        "product-section-schema.product-section-plan"
+      ]
+    },
+    "seo": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "global-schema.seo",
+      "repeatable": false
+    },
+    "coreCategories": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product-category.product-category",
+      "inversedBy": "core_products"
+    },
+    "solutionCategories": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product-category.product-category",
+      "inversedBy": "solution_products"
+    }
+  }
+}

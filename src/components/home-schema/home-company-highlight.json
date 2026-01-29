@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_home_schema_home_company_highlights",
+  "info": {
+    "displayName": "Home-company-highlight"
+  },
+  "options": {},
+  "attributes": {
+    "video_url": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "button": {
+      "type": "component",
+      "component": "global-schema.button",
+      "repeatable": true
+    },
+    "description_card": {
+      "type": "component",
+      "component": "home-schema.home-description-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

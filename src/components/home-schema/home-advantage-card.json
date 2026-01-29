@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_home_schema_home_advantage_cards",
+  "info": {
+    "displayName": "Home-advantage-card"
+  },
+  "options": {},
+  "attributes": {
+    "icon_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "metatitle": {
+      "type": "string"
+    },
+    "features": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

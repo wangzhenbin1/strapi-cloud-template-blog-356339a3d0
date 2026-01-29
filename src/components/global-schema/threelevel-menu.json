@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_global_schema_threelevel_menus",
+  "info": {
+    "displayName": "Threelevel-menu"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

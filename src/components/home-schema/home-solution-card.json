@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_home_schema_home_solution_cards",
+  "info": {
+    "displayName": "Home-solution-card"
+  },
+  "options": {},
+  "attributes": {
+    "icon_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "solution_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product-category.product-category"
+    }
+  },
+  "config": {}
+}

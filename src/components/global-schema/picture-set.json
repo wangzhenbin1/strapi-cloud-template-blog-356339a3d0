@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_global_schema_picture_sets",
+  "info": {
+    "displayName": "Picture-set"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

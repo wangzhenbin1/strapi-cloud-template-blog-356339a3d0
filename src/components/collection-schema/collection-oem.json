@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_collection_schema_collection_oems",
+  "info": {
+    "displayName": "Collection-oem"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "sutitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "button": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

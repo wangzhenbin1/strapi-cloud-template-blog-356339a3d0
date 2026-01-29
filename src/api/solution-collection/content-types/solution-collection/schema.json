@@ -1,0 +1,14 @@
+{
+  "kind": "singleType",
+  "collectionName": "solution_collections",
+  "info": {
+    "singularName": "solution-collection",
+    "pluralName": "solution-collections",
+    "displayName": "SolutionCollection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

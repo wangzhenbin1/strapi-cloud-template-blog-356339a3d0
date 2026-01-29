@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_product_section_schema_product_section_plans",
+  "info": {
+    "displayName": "ProductSection-plan"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "plan_products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product"
+    }
+  },
+  "config": {}
+}

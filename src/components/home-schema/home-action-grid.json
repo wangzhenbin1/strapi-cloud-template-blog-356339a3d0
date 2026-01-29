@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_home_schema_home_action_grids",
+  "info": {
+    "displayName": "Home-action-grid"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "metatitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

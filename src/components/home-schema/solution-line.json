@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_home_schema_solution_lines",
+  "info": {
+    "displayName": "Home-solution-line"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "solution_card": {
+      "type": "component",
+      "component": "home-schema.home-solution-card",
+      "repeatable": true
+    },
+    "solution": {
+      "type": "component",
+      "component": "home-schema.home-solution",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

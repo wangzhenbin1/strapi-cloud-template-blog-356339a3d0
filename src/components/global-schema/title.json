@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_schema_titles",
+  "info": {
+    "displayName": "Title"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "advantages_section": {
+      "type": "component",
+      "component": "home-schema.home-advantage-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

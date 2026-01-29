@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_menu_schema_menus",
+  "info": {
+    "displayName": "Menu"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "sub_menu": {
+      "type": "component",
+      "component": "menu-schema.sub-menu",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

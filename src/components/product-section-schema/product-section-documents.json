@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_section_schema_product_section_documents",
+  "info": {
+    "displayName": "ProductSection-documents"
+  },
+  "options": {},
+  "attributes": {
+    "section_title": {
+      "type": "string"
+    },
+    "documents": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

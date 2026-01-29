@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_home_schema_home_stat_items",
+  "info": {
+    "displayName": "Home-stat-item"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

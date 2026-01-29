@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_collection_schema_collection_products",
+  "info": {
+    "displayName": "Collection-product"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "button": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "product_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product-category.product-category"
+    }
+  },
+  "config": {}
+}

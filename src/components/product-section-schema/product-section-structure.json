@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_section_schema_product_section_structures",
+  "info": {
+    "displayName": "ProductSection-structure"
+  },
+  "options": {},
+  "attributes": {
+    "section_title": {
+      "type": "string"
+    },
+    "structure_chart": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

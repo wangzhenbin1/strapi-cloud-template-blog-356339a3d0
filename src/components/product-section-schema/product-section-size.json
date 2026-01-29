@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_product_section_schema_product_section_sizes",
+  "info": {
+    "displayName": "ProductSection-size"
+  },
+  "options": {},
+  "attributes": {
+    "section_title": {
+      "type": "string"
+    },
+    "dimension_figure": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

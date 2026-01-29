@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_schema_menu_items",
+  "info": {
+    "displayName": "Primary-menu"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "custom_subitems": {
+      "type": "component",
+      "component": "global-schema.menu-sub-items",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
